@@ -1,9 +1,35 @@
+! ===== 腾讯优量汇 / 广点通 =====
 ||gdt.qq.com^
 ||gdtimg.com^
+||ugdtimg.com^
 ||adnet.qq.com^
 ||pgdt.gtimg.com^
 ||pgdt.gtimg.cn^
+||sdk.e.qq.com^
+! 注意：beacon.qq.com 为腾讯通用上报，可能误伤 QQ/微信系，按需保留
 ||beacon.qq.com^
+
+! ===== 穿山甲（字节广告）=====
+||api-access.pangolin-sdk-toutiao.com^
+||api-access.pangolin-sdk-toutiao-b.com^
+||log-api.pangolin-sdk-toutiao.com^
+||log-api.pangolin-sdk-toutiao-b.com^
+||gromore.pangolin-sdk-toutiao.com^
+||pglstatp-toutiao.com^
+||pangolin.snssdk.com^
+||pangolin-sdk-toutiao.com^
+||scc.bytedance.pangle.cn^
+||toblog.ctobsnssdk.com^
+
+! ===== 其他广告 / 统计 SDK =====
+||sigmob.cn^
+||mssdk.volces.com^
+||lf-cdn-tos.bytescm.com^$app=android.jiapinyuan.bz
+
+! ===== 风险项：字节系宽后缀，担心误伤抖音/豆包可删除 =====
+||zijieapi.com^
+
+! ===== 小说/短剧广告视频域名（与包子漫画无关，按需保留）=====
 /^.*-reading-ad\.qznovelvod\.com$/
 /^.*-ad-sign\.byteimg\.com$/
 /^ads.*-normal-l.*\.zijieapi\.com$/
@@ -11,12 +37,3 @@
 /^.*-misc-l.*\.fqnovel\.com$/
 /^.*-iosreadingvideo\.qznovelvod\.com$/
 /^v11-cold1\.douyinvod\.com$/
-||api-access.pangolin-sdk-toutiao.com^
-||api-access.pangolin-sdk-toutiao-b.com^
-||log-api.pangolin-sdk-toutiao.com^
-||log-api.pangolin-sdk-toutiao-b.com^
-||gromore.pangolin-sdk-toutiao.com^
-||pglstatp-toutiao.com^
-||scc.bytedance.pangle.cn^
-||pangolin.snssdk.com^
-||lf-cdn-tos.bytescm.com^$app=android.jiapinyuan.bz
