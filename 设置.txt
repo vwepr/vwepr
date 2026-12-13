@@ -48,3 +48,24 @@ https://doh.pub/dns-query
 Bootstrap DNS
 223.5.5.5
 114.114.114.114
+
+
+
+
+上游dns
+https://dns.alidns.com/dns-query
+https://doh.pub/dns-query
+223.5.5.5
+119.29.29.29
+
+
+后背dns
+223.5.5.5
+119.29.29.29
+
+Bootstrap DNS 服务器
+223.5.5.5
+119.29.29.29
+
+
+
